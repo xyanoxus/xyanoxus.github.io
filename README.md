@@ -5,7 +5,7 @@ The question was "What’s still worth learning when intelligence is cheap?"
 He answered<br>
 **"You can outsource your thinking, but you can't outsource your understanding."**
 
-
+<br>
 #### AI vs. Mathematicians
 A month ago, on November 20, 2026, Anthropic mathematician Levent Alpöge released a formal proof of the Riemann hypothesis written alongside Claude AI.
 Many say the Riemann hypothesis has been proved. But here's how I see it:<br>
